@@ -1,0 +1,230 @@
+Filetype: Flipper SubGhz Setting File
+Version: 1
+
+# Erie County, PA frequency list for the Flipper Zero POCSAG Pager app (Momentum)
+# Location on SD card: /ext/pocsag/settings.txt
+# Sources: RadioReference Erie County DB + Erie County P25 system, zentis.us Erie scanner list
+# Custom frequencies appear at the END of the app's frequency list
+# [EXT] = needs Momentum extended range   [VHF] = below CC1101 range, Flipper skips it
+# Only the PAGING section carries pager traffic; the rest are voice/digital radio
+
+Add_standard_frequencies: true
+
+Default_frequency: 929500000
+
+# ===== Frequencies =====
+
+# --- PAGING - what the POCSAG app actually decodes ---
+# Erie County Fire Paging (analog tone per RadioReference)
+Frequency: 453950000
+# Millcreek Twp Fire Paging (analog tone per RadioReference)
+Frequency: 462962500
+# DAPNET amateur POCSAG paging (app default; no confirmed Erie transmitter)
+Frequency: 439987500
+# Commercial paging band - Spok / American Messaging [EXT]
+Frequency: 929000000
+# Commercial paging band - Spok / American Messaging [EXT]
+Frequency: 929500000
+# Commercial paging band - Spok / American Messaging [EXT]
+Frequency: 931000000
+# Commercial paging band - Spok / American Messaging [EXT]
+Frequency: 931500000
+# UPMC Hamot hospital pager system [VHF]
+Frequency: 152007500
+# Saint Vincent hospital pager system [VHF]
+Frequency: 163250000
+
+# --- Erie County P25 public safety system - control channels (digital, not POCSAG) ---
+# Urban (City) simulcast
+Frequency: 460025000
+# Urban (City) simulcast
+Frequency: 460125000
+# Urban (City) simulcast
+Frequency: 460250000
+# Urban (City) simulcast
+Frequency: 460350000
+# Urban (City) simulcast
+Frequency: 460450000
+# Urban (City) simulcast
+Frequency: 460550000
+# Countywide simulcast
+Frequency: 453050000
+# Countywide simulcast
+Frequency: 453175000
+# Countywide simulcast
+Frequency: 453412500
+# Countywide simulcast
+Frequency: 453550000
+# Countywide simulcast
+Frequency: 453650000
+# Countywide simulcast
+Frequency: 453750000
+# Edinboro site / also Fire On-Site 1
+Frequency: 453100000
+# Edinboro site
+Frequency: 453512500
+# Edinboro site
+Frequency: 460062500
+# Edinboro site
+Frequency: 460475000
+# Ripley site
+Frequency: 453487500
+# Ripley site / also Fire On-Site 3
+Frequency: 453725000
+# Ripley site
+Frequency: 460412500
+# Ripley site
+Frequency: 460600000
+
+# --- Erie County fire on-scene tactical ---
+# Fire On-Site 2
+Frequency: 458100000
+# Fire On-Site 4
+Frequency: 458725000
+# Fire On-Site 5
+Frequency: 453737500
+# Fire On-Site 6
+Frequency: 458737500
+# Fire On-Site 7
+Frequency: 453837500
+# Fire On-Site 8
+Frequency: 458837500
+
+# --- EMS / medical transport ---
+# Erie County MedCom - EMS dispatch
+Frequency: 462950000
+# Med-5 Erie hospital patch
+Frequency: 463100000
+# Med-2 Corry hospital patch
+Frequency: 463025000
+# Emergycare med taxi [VHF]
+Frequency: 155220000
+# STAT MedEvac dispatch [VHF]
+Frequency: 155265000
+# STAT MedEvac ops [VHF]
+Frequency: 159480000
+
+# --- UPMC Hamot ---
+# Shared hospital business channel [VHF]
+Frequency: 151685000
+# HEAR ambulance/hospital coordination [VHF]
+Frequency: 155280000
+# Staff radios
+Frequency: 461325000
+# Staff radios
+Frequency: 461487500
+# Staff radios
+Frequency: 461512500
+# Staff radios
+Frequency: 463325000
+# Staff radios [EXT]
+Frequency: 464125000
+# Radio repeater input [EXT]
+Frequency: 466037500
+# Radio repeater input [EXT]
+Frequency: 466062500
+# Radio repeater input [EXT]
+Frequency: 466087500
+# Radio repeater input [EXT]
+Frequency: 466112500
+# Radio repeater input [EXT]
+Frequency: 466637500
+# Radio repeater input [EXT]
+Frequency: 466687500
+# Radio repeater input [EXT]
+Frequency: 466762500
+# Radio repeater input [EXT]
+Frequency: 466812500
+# Radio repeater input [EXT]
+Frequency: 469312500
+# Radio repeater input [EXT]
+Frequency: 469337500
+# Radio repeater input [EXT]
+Frequency: 469362500
+# Radio repeater input [EXT]
+Frequency: 469412500
+
+# --- Saint Vincent (AHN) ---
+# Ambulance-to-hospital patient reports [VHF]
+Frequency: 155340000
+# Staff radios (start of listed range)
+Frequency: 453025000
+# Staff radios (end of listed range)
+Frequency: 463987500
+# Low-power telemetry (start of range) [EXT]
+Frequency: 466212500
+# Low-power telemetry (end of range) [EXT]
+Frequency: 469462500
+
+# --- County / City of Erie services ---
+# Erie County Prison security (DMR)
+Frequency: 453437500
+# Erie Water Authority
+Frequency: 452187500
+# Erie wastewater treatment plant
+Frequency: 453625000
+# Erie Housing Authority
+Frequency: 453925000
+# Erie schools nutrition (DMR)
+Frequency: 452275000
+# Erie schools transportation (DMR)
+Frequency: 461625000
+
+# --- Erie Metro Transit (EMTA buses) ---
+# EMTA dispatch (DMR)
+Frequency: 453225000
+# EMTA direct calls (DMR)
+Frequency: 453200000
+# EMTA maintenance (DMR)
+Frequency: 453825000
+
+# --- School districts ---
+# Fairview SD transportation
+Frequency: 463475000
+# Girard SD buses
+Frequency: 462062500
+# Harbor Creek SD buses
+Frequency: 463712500
+# Montessori / Tracy Elementary [EXT]
+Frequency: 464500000
+# Millcreek SD campus 1 (DMR)
+Frequency: 451512500
+# Millcreek SD campus 2 (DMR)
+Frequency: 456512500
+# Northwestern SD transportation [EXT]
+Frequency: 464687500
+# Millcreek SD transportation (DMR) [VHF]
+Frequency: 151580000
+# Millcreek SD transportation [VHF]
+Frequency: 155160000
+
+# --- Colleges ---
+# Gannon University security [EXT]
+Frequency: 464425000
+# LECOM (DMR)
+Frequency: 461537500
+# Mercyhurst maintenance
+Frequency: 461925000
+# Penn State Behrend maintenance
+Frequency: 452775000
+
+# --- From your original list ---
+# 450 MHz broadcast remote pickup band
+Frequency: 450000000
+# 450 MHz broadcast remote pickup band
+Frequency: 450050000
+# 450 MHz broadcast remote pickup band
+Frequency: 450100000
+
+# ===== Hopping list (used when Hopping: ON) =====
+# Paging frequencies only
+
+Hopper_frequency: 453950000
+Hopper_frequency: 462962500
+Hopper_frequency: 439987500
+Hopper_frequency: 929000000
+Hopper_frequency: 929500000
+Hopper_frequency: 931000000
+Hopper_frequency: 931500000
+Hopper_frequency: 152007500
+Hopper_frequency: 163250000
