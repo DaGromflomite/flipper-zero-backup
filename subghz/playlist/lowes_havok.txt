@@ -1,0 +1,8 @@
+
+sub: /ext/subghz/customer service/Lowes/Appliance_Desk.sub
+sub: /ext/subghz/customer service/Lowes/Blind_Cutting.sub
+sub: /ext/subghz/customer service/Lowes/Electrical.sub
+sub: /ext/subghz/customer service/Lowes/Flooring_Desk.sub
+sub: /ext/subghz/customer service/Lowes/Outdoor_Power_Equipment_Desk.sub
+sub: /ext/subghz/customer service/Lowes/Packaged_Rugs.sub
+sub: /ext/subghz/customer service/Lowes/Water_Heaters.sub

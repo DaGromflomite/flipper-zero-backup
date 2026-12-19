@@ -1,0 +1,10 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/Misc/Boomtone_DJ/A.sub
+DOWN: /ext/subghz/Misc/Boomtone_DJ/B.sub
+LEFT: /ext/subghz/Misc/Boomtone_DJ/C.sub
+RIGHT: /ext/subghz/Misc/Boomtone_DJ/D.sub
+ULABEL: A button
+DLABEL: B button
+LLABEL: C Button
+RLABEL: D Button

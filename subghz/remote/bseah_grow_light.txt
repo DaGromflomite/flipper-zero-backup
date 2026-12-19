@@ -1,0 +1,12 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/LED/bseah_grow_light/bseah_brighten.sub
+DOWN: /ext/subghz/LED/bseah_grow_light/bseah_dim.sub
+LEFT: /ext/subghz/LED/bseah_grow_light/bseah_off.sub
+RIGHT: /ext/subghz/LED/bseah_grow_light/bseah_on.sub
+OK: /ext/subghz/LED/bseah_grow_light/bseah_cycle_spectrum.sub
+ULABEL: Brighten  
+DLABEL: Dim  
+LLABEL: Off  
+RLABEL: On  
+OKLABEL: Cycle

@@ -1,0 +1,11 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/x10/X10_All-ON.sub
+DOWN: /ext/subghz/x10/X10_All-OFF.sub
+LEFT: /ext/subghz/x10/X10_All-LIGHTS-OFF.sub
+RIGHT: /ext/subghz/x10/X10_All-ON.sub
+ULABEL: All_On
+DLABEL: All_Off
+LLABEL: All_lights_Off
+RLABEL: All_lights_on
+UBUTTON: 02

@@ -1,0 +1,12 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/Fans/fan_bruteforce/fan_brute-High.sub
+DOWN: /ext/subghz/Fans/fan_bruteforce/fan_brute-Lit.sub
+LEFT: /ext/subghz/Fans/fan_bruteforce/fan_brute-Low.sub
+RIGHT: /ext/subghz/Fans/fan_bruteforce/fan_brute-Med.sub
+OK: /ext/subghz/Fans/fan_bruteforce/fan_brute-Off.sub
+ULABEL: Fan_high_bruteForce
+DLABEL: Fan_Lit_BruteForce
+LLABEL: Fan_Low_BruteForce
+RLABEL: Fan_med_BruteForce
+OKLABEL: Fan_Off_bruteForce

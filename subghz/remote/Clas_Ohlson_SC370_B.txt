@@ -1,0 +1,12 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/Doorbells/Clas_Ohlson/SC370_SC321T/W727 4.sub
+DOWN: /ext/subghz/Doorbells/Clas_Ohlson/SC370_SC321T/W727 5.sub
+LEFT: /ext/subghz/Doorbells/Clas_Ohlson/SC370_SC321T/W727 6.sub
+RIGHT: /ext/subghz/Doorbells/Clas_Ohlson/SC370_SC321T/W727 7.sub
+OK: /ext/subghz/Doorbells/Clas_Ohlson/SC370_SC321T/W727 9.sub
+ULABEL: Melody 1
+DLABEL: Melody 2
+LLABEL: Melody 3
+RLABEL: Melody 4
+OKLABEL: Alarm

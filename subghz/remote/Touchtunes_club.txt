@@ -1,0 +1,8 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/TouchTunes/pin/0/On_Off.sub
+DOWN: /ext/subghz/TouchTunes/pin/0/P3_Skip.sub
+ULABEL: On_off
+DLABEL: Skip
+UBUTTON: 01
+DBUTTON: 02

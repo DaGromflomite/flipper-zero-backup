@@ -1,0 +1,12 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/Doorbells/W727/W727_4.sub
+DOWN: /ext/subghz/Doorbells/W727/W727_5.sub
+LEFT: /ext/subghz/Doorbells/W727/W727_6.sub
+RIGHT: /ext/subghz/Doorbells/W727/W727_7.sub
+OK: /ext/subghz/Doorbells/W727/W727_9.sub
+ULABEL: Melody 1
+DLABEL: Melody 2
+LLABEL: Melody 3
+RLABEL: Melody 4
+OKLABEL: Alarm

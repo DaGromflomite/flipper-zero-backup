@@ -1,0 +1,6 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/Garages/deBruijn/EU_Edition/Binary/deBruijn433AllBit-EU.sub
+DOWN: /ext/subghz/Garages/deBruijn/EU_Edition/Binary/deBruijn868AllBit-EU.sub
+ULABEL: 433
+DLABEL: 868

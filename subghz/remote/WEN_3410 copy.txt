@@ -1,0 +1,9 @@
+
+Filetype: Flipper SubRem Map file
+Version: 1
+DOWN: /ext/subghz/Fog_Machine/Off.sub
+RIGHT: /ext/subghz/Misc/WEN_3410/Time.sub
+OK: /ext/subghz/Misc/WEN_3410/On_speed.sub
+DLABEL: 0ff 
+RLABEL: Time 
+OKLABEL: On-Speed

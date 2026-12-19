@@ -1,0 +1,12 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/Doorbells/Clas_Ohlson/SC370_SC321T/W727 1.sub
+DOWN: /ext/subghz/Doorbells/Clas_Ohlson/SC370_SC321T/W727 2.sub
+LEFT: /ext/subghz/Doorbells/Clas_Ohlson/SC370_SC321T/W727 3.sub
+RIGHT: /ext/subghz/Doorbells/Clas_Ohlson/SC370_SC321T/W727 8.sub
+OK: /ext/subghz/Doorbells/Clas_Ohlson/SC370_SC321T/W727 9.sub
+ULABEL: Ding-Dong L
+DLABEL: Ding-Dong S
+LLABEL: Telephone
+RLABEL: Barking dog
+OKLABEL: Alarm

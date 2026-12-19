@@ -1,0 +1,12 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/LED/Federal_Spotlight/Up.sub
+DOWN: /ext/subghz/TouchTunes/raw/Down.sub
+LEFT: /ext/subghz/TouchTunes/raw/Left.sub
+RIGHT: /ext/subghz/TouchTunes/raw/Right.sub
+OK: /ext/subghz/Multimedia/ATI_Wonder_II/Ok.sub
+ULABEL: Up Label
+DLABEL: Down Label
+LLABEL: Left Label
+RLABEL: Right Label
+OKLABEL: Ok Label

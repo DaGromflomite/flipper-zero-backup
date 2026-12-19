@@ -1,0 +1,12 @@
+Filetype: Flipper SubRem Map file
+Version: 1
+UP: /ext/subghz/Misc/Sextoy/Egg_Vibrator/Egg_vib_intensity.sub
+DOWN: /ext/subghz/Misc/Sextoy/Egg_Vibrator/Egg_vib_mode.sub
+LEFT: /ext/subghz/Misc/Sextoy/Egg_Vibrator/Egg_vib_power.sub
+RIGHT: /ext/subghz/Misc/Sextoy/Sinful_Bullet_Vibrator/Sinful_level.sub
+OK: /ext/subghz/Misc/Sextoy/Sinful_Bullet_Vibrator/Sinful_power.sub
+ULABEL: Egg Intense
+DLABEL: Egg Mode
+LLABEL: Egg PWR
+RLABEL: Bullet Intense
+OKLABEL: Bullet PWR
