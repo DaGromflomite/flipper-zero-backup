@@ -1,0 +1,28 @@
+# --- Private / secret: NEVER commit (see README) ---
+apps_data/
+.int/
+u2f/
+update/
+
+# Personal access-card dumps and key-crack logs
+*.picopass
+*Georges*
+*georges*
+*Mercyhurst*
+*mercyhurst*
+*MercyID*
+.loclass.log
+
+# Dated personal captures (card/tag saves)
+*20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]_*.rfid
+*20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]_*.nfc
+
+# Windows / OS cruft
+System Volume Information/
+.cache/
+.tmp/
+Thumbs.db
+.DS_Store
+
+# Oversized (GitHub 100 MB hard limit)
+lfrfid/assets/H10301_BF/H10301_BF.txt
